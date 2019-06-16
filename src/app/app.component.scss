@@ -5,6 +5,11 @@
     align-items: center;
 }
 
+#content {
+    width: 80%;
+    margin: auto;
+}
+
 @media only screen and (max-width: 800px) {
     #page-container {
         margin: 0 5% 0 5%;
