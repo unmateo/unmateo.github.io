@@ -3,14 +3,29 @@ import { NgModule } from '@angular/core';
 
 import { AppRoutingModule } from './app-routing.module';
 import { AppComponent } from './app.component';
+import { MeComponent } from './pages/me/me.component';
+import { HomeComponent } from './pages/home/home.component';
+import { ContactComponent } from './components/contact/contact.component';
+import { ExperienceComponent } from './pages/experience/experience.component';
+import { KnowledgeComponent } from './pages/knowledge/knowledge.component';
+import { ToolbarComponent } from './components/toolbar/toolbar.component';
+import { MaterialModule } from './material.module';
+
 
 @NgModule({
   declarations: [
-    AppComponent
+    AppComponent,
+    MeComponent,
+    HomeComponent,
+    ContactComponent,
+    ExperienceComponent,
+    KnowledgeComponent,
+    ToolbarComponent,
   ],
   imports: [
     BrowserModule,
-    AppRoutingModule
+    AppRoutingModule,
+    MaterialModule,
   ],
   providers: [],
   bootstrap: [AppComponent]
