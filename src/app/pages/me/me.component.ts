@@ -6,7 +6,7 @@ import { Component, OnInit } from '@angular/core';
   styleUrls: ['./me.component.scss']
 })
 export class MeComponent implements OnInit {
-
+  hobbies = ["bike","boat","book","forest","music","travel"]
   constructor() { }
 
   ngOnInit() {
