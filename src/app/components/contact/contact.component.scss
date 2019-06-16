@@ -10,7 +10,7 @@
 }
 
 
-.social-icons > img {
+img {
     width: 72px;
     margin: 10px;
 }
@@ -21,7 +21,7 @@
 }
 
 @media only screen and (max-width: 1200px) {
-    .social-icons > img {
+    img {
         width: 48px;
     }
     .container {
@@ -31,7 +31,7 @@
 }
 
 @media only screen and (max-width: 600px) {
-    .social-icons > img {
+    img {
         width: 38px;
     }
     .container {
@@ -41,7 +41,7 @@
 }
 
 @media only screen and (max-width: 420px) {
-    .social-icons > img {
+    img {
         width: 32px;
     }
     .container {
