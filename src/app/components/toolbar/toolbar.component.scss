@@ -5,8 +5,8 @@ mat-toolbar {
     justify-items: center;
     align-items: center;
     grid-template-columns: 1fr 1fr;
-    margin-top: 10px;
-    margin-bottom: 10px;
+    margin-top: 20px;
+    margin-bottom: 20px;
     padding: 0;
 }
 .mat-toolbar-row, .mat-toolbar-single-row {
@@ -16,10 +16,17 @@ mat-toolbar {
     text-decoration: none;
     padding: 1rem;
     font-size: 1.5rem;
+    color: gray;
+    font-weight: 300;
 }
 
 app-contact {
     border-right: 1px black solid;
+}
+
+a.active {
+    color: black;
+    font-weight: 500;
 }
 
 @media only screen and (max-width: 800px) {

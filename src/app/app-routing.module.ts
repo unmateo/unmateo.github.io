@@ -6,7 +6,7 @@ import { ExperienceComponent } from './pages/experience/experience.component';
 import { KnowledgeComponent } from './pages/knowledge/knowledge.component';
 
 const routes: Routes = [
-  { path: '', component: HomeComponent, data: { label: 'Home'}},
+  { path: 'home', component: HomeComponent, data: { label: 'Home'}},
   { path: 'me', component: MeComponent, data: { label: 'Me'}},
   { path: 'experience', component: ExperienceComponent, data: { label: 'Experience'}},
   { path: 'knowledge', component: KnowledgeComponent, data: { label: 'Knowledge'}}
