@@ -3,50 +3,36 @@
     display: grid;
     justify-items: center;
     align-items: center;
-    grid-template-columns: 300px 300px;
-    width: 600px;
-    margin: auto;
-    margin-top: 10px;
+    grid-template-columns: 1fr 1fr;
 }
 
-
 img {
-    width: 72px;
+    width: 64px;
     margin: 10px;
 }
 
-.name-title h1,h2 {
-    margin-block-start: auto;
-    margin-block-end: auto;
+.name-title > * {
+    margin: -5px 0 -5px 10px;
+}
+
+.social-icons { 
+    margin-right: 10px;
 }
 
 @media only screen and (max-width: 1200px) {
     img {
         width: 48px;
     }
-    #contact-container {
-        grid-template-columns: 210px 210px;
-        width: 420px;
-    }
 }
 
 @media only screen and (max-width: 600px) {
     img {
         width: 38px;
-    }
-    #contact-container {
-        grid-template-columns: 180px 180px;
-        width: 360px;
-    }   
+    } 
 }
 
 @media only screen and (max-width: 420px) {
     img {
         width: 32px;
-    }
-    #contact-container {
-        grid-template-columns: 200px;
-        width: 200px;
-        text-align: center;
     }
 }

@@ -1,10 +1,33 @@
+mat-toolbar {
+    background-color: white;
+    color: black;
+    display: grid;
+    justify-items: center;
+    align-items: center;
+    grid-template-columns: 1fr 1fr;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    padding: 0;
+}
+.mat-toolbar-row, .mat-toolbar-single-row {
+    height: unset;
+}
 .mat-button {
     text-decoration: none;
     padding: 1rem;
+    font-size: 1.5rem;
 }
 
-@media only screen and (max-width: 420px) {
-    mat-toolbar {
-        padding: unset;
+app-contact {
+    border-right: 1px black solid;
+}
+
+@media only screen and (max-width: 800px) {
+    mat-toolbar{
+        grid-template-columns: 1fr;
+    }
+    app-contact {
+        border-right: unset;
+        border-bottom: 1px black solid;
     }
 }
