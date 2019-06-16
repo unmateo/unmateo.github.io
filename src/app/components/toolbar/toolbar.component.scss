@@ -1,0 +1,10 @@
+.mat-button {
+    text-decoration: none;
+    padding: 1rem;
+}
+
+@media only screen and (max-width: 420px) {
+    mat-toolbar {
+        padding: unset;
+    }
+}
