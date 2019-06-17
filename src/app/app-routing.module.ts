@@ -9,7 +9,8 @@ const routes: Routes = [
   { path: 'home', component: HomeComponent, data: { label: 'Home'}},
   { path: 'me', component: MeComponent, data: { label: 'Me'}},
   { path: 'experience', component: ExperienceComponent, data: { label: 'Experience'}},
-  { path: 'knowledge', component: KnowledgeComponent, data: { label: 'Knowledge'}}
+  { path: 'knowledge', component: KnowledgeComponent, data: { label: 'Knowledge'}},
+  { path: '', redirectTo: 'home', pathMatch: 'full'},
 ];
 
 @NgModule({
