@@ -10,6 +10,6 @@ export class KnowledgeComponent implements OnInit {
   constructor() { }
 
   ngOnInit() {
-  }
 
+}
 }
