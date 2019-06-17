@@ -1,14 +1,6 @@
-<div>
-  <div  style="display: inline-flex;">
-      <p>This is&nbsp;</p> <p style="text-decoration: line-through">me&nbsp;</p><p> my face:</p> 
+  <div class="container">
+    <img src="assets/icons/mateo.gif" alt="myself">
+    <img src="assets/icons/bsas.gif" alt="buenos aires">
+    <img class="hobbie" *ngFor="let hobbie of hobbies" src="assets/icons/{{ hobbie }}.png" alt="{{ hobbie }}">
   </div>
 
-  <img src="assets/icons/mateo.gif" alt="myself">
-</div>
-<p>
-  This is where I'm living right now:
-</p>
-<p>
-  These are some of the things I like:
-</p>
-<img class="hobbie" *ngFor="let hobbie of hobbies" src="assets/icons/{{ hobbie }}.png" alt="{{ hobbie }}">

@@ -1,7 +1,42 @@
 img {
-    width: 10rem;
+    height: 280px;
 }
 
 .hobbie {
-    width: 72px;
+    height: 72px;
+}
+
+.container {
+    display: grid;
+    justify-items: center;
+    align-items: center;
+    grid-template-columns: 280px 280px 280px 280px;
+    grid-auto-rows: 1fr;
+    object-fit: cover;
+    grid-gap: 2rem;
+    margin-top: 
+}
+
+@media only screen and (max-width: 1200px) {
+    img {
+        height: 180px;
+    }
+    .hobbie {
+        height: 56px;
+    }
+    .container {
+        grid-template-columns: 180px 180px 180px 180px;
+    }
+}
+
+@media only screen and (max-width: 800px) {
+    img {
+        height: 160px;
+    }
+    .hobbie {
+        height: 48px;
+    }
+    .container {
+        grid-template-columns: 160px 160px;
+    }
 }
