@@ -1,0 +1,16 @@
+@import "~@angular/material/theming";
+@import '~angular-mgl-timeline/theme';
+
+@include mat-core();
+
+$unmateo-primary: mat-palette($mat-indigo);
+$unmateo-accent: mat-palette($mat-pink, A200, A100, A400);
+$unmateo-warn: mat-palette($mat-red);
+$unmateo-theme: mat-light-theme(
+  $unmateo-primary,
+  $unmateo-accent,
+  $unmateo-warn
+);
+
+@include angular-material-theme($unmateo-theme);
+@include angular-material-theme($unmateo-theme);

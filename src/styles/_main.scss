@@ -1,0 +1,23 @@
+@import "./theme/material";
+@import "./theme/var";
+
+html {
+    font-family: 'Roboto', serif;
+    font-size: 14px
+}
+body {
+    margin: unset;
+    
+}
+
+@media only screen and (max-width: 1200px) {
+    html {
+        font-size: 12px;
+    }
+}
+
+@media only screen and (max-width: 319px) {
+    body {
+        display: None;
+    }
+}
