@@ -15,4 +15,5 @@ export class JobComponent implements OnInit {
   ngOnInit() {
   }
 
+
 }
