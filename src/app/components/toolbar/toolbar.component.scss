@@ -8,6 +8,7 @@ mat-toolbar {
     margin-top: 20px;
     margin-bottom: 40px;
     padding: 0;
+    
 }
 .mat-toolbar-row, .mat-toolbar-single-row {
     height: unset;
@@ -18,10 +19,6 @@ mat-toolbar {
     font-size: 1.5rem;
     color: gray;
     font-weight: 300;
-}
-
-app-contact {
-    border-right: 1px black solid;
 }
 
 a.active {
