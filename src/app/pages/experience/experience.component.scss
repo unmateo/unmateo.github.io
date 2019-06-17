@@ -1,5 +1,6 @@
 * {
     box-sizing: border-box;
+    text-align: center;
   }
   
 
@@ -38,7 +39,7 @@
     height: 20px;
     right: -14px;
     background-color: white;
-    border: 4px solid #FF9F55;
+    border: 4px solid black;
     top: 41px;
     border-radius: 50%;
     z-index: 1;
@@ -69,7 +70,12 @@
   }
   
   /* Media queries - Responsive timeline on screens less than 600px wide */
-  @media screen and (max-width: 600px) {
+  @media screen and (max-width: 800px) {
+
+    * {
+      text-align: left;
+    }
+    
     /* Place the timelime to the left */
     .timeline::after {
     left: 31px;
@@ -78,8 +84,11 @@
     /* Full-width containers */
     .container {
     width: 100%;
-    padding-left: 70px;
-    padding-right: 25px;
+    padding: 13px 0px 0px 47px;
+    }
+
+    .content {
+      padding: 20px 0;
     }
   
     /* Make sure all circles are at the same spot */

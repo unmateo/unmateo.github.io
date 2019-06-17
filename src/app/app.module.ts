@@ -10,7 +10,7 @@ import { ExperienceComponent } from './pages/experience/experience.component';
 import { KnowledgeComponent } from './pages/knowledge/knowledge.component';
 import { ToolbarComponent } from './components/toolbar/toolbar.component';
 import { MaterialModule } from './material.module';
-import { JobComponent } from './components/job/job.component';
+import { JobComponent } from './pages/experience/job.component';
 
 
 @NgModule({
