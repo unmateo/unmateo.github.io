@@ -1,6 +1,5 @@
 * {
     box-sizing: border-box;
-    text-align: center;
   }
   
 
@@ -48,11 +47,13 @@
   /* Place the container to the left */
   .left {
     left: 0;
+    text-align: right;
   }
   
   /* Place the container to the right */
   .right {
     left: 50%;
+    text-align: left;
   }
   
   
@@ -75,7 +76,7 @@
     * {
       text-align: left;
     }
-    
+
     /* Place the timelime to the left */
     .timeline::after {
     left: 31px;
@@ -88,7 +89,7 @@
     }
 
     .content {
-      padding: 20px 0;
+      padding: 20px 10px;
     }
   
     /* Make sure all circles are at the same spot */
