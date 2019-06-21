@@ -11,6 +11,8 @@ import { KnowledgeComponent } from './pages/knowledge/knowledge.component';
 import { ToolbarComponent } from './components/toolbar/toolbar.component';
 import { MaterialModule } from './material.module';
 import { JobComponent } from './pages/experience/job.component';
+import { RingComponent } from './components/ring/ring.component';
+import { RingQuarterComponent } from './components/ring/ring-quarter.component';
 
 
 @NgModule({
@@ -22,7 +24,9 @@ import { JobComponent } from './pages/experience/job.component';
     ExperienceComponent,
     KnowledgeComponent,
     ToolbarComponent,
-    JobComponent
+    JobComponent,
+    RingComponent,
+    RingQuarterComponent
   ],
   imports: [
     BrowserModule,

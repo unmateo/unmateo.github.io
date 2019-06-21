@@ -6,8 +6,11 @@ import { Component, OnInit } from '@angular/core';
   styleUrls: ['./knowledge.component.scss']
 })
 export class KnowledgeComponent implements OnInit {
+  categories: Array<string>;
 
-  constructor() { }
+  constructor() { 
+    this.categories = [""]
+  }
 
   ngOnInit() {
 

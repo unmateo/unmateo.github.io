@@ -14,7 +14,6 @@ export class ToolbarComponent implements OnInit {
   constructor(private router: Router) { }
 
   ngOnInit() {
-    console.log(this.router.config);
     this.navLinks = Object.assign([],this.router.config);
     this.navLinks.pop(); // saco la ruta default
   }
