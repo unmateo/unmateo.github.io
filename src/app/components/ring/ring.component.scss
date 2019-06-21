@@ -1,11 +1,10 @@
 .container {
   position: relative;
-  padding-top: 100%;
-  width: 100%;
+  width: inherit;
 }
 img {
   position: absolute;
   width: 45%;
-  margin-top: -67%;
+  margin-top: 32%;
   margin-left: 27%;
 }

@@ -8,6 +8,7 @@
     position: relative;
     max-width: 1200px;
     margin: 0 auto;
+    min-width: 800px;
   }
   
   /* The actual timeline (the vertical ruler) */
@@ -76,11 +77,14 @@
 
   /* Media queries - Responsive timeline on screens less than 600px wide */
   @media screen and (max-width: 800px) {
-
+    
     * {
       text-align: left;
     }
 
+    .timeline {
+      min-width: unset;
+    }
     /* Place the timelime to the left */
     .timeline::after {
     left: 31px;
