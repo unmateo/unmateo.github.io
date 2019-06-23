@@ -1,6 +1,3 @@
   <div class="container">
-    <img src="assets/icons/mateo.gif" alt="myself">
-    <img src="assets/icons/bsas.gif" alt="buenos aires">
-    <img class="hobbie" *ngFor="let hobbie of hobbies" src="assets/icons/{{ hobbie }}.png" alt="{{ hobbie }}">
+    <app-me-card [name]="hobbie" *ngFor="let hobbie of hobbies" (event)="verify($event)"></app-me-card>
   </div>
-

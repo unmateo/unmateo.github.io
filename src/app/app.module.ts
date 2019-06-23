@@ -13,6 +13,7 @@ import { MaterialModule } from './material.module';
 import { JobComponent } from './pages/experience/job.component';
 import { RingComponent } from './pages/knowledge/ring/ring.component';
 import { RingQuarterComponent } from './pages/knowledge/ring/ring-quarter.component';
+import { MeCardComponent } from './pages/me/me-card/me-card.component';
 
 
 @NgModule({
@@ -26,7 +27,8 @@ import { RingQuarterComponent } from './pages/knowledge/ring/ring-quarter.compon
     ToolbarComponent,
     JobComponent,
     RingComponent,
-    RingQuarterComponent
+    RingQuarterComponent,
+    MeCardComponent
   ],
   imports: [
     BrowserModule,

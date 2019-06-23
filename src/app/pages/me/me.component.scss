@@ -1,37 +1,102 @@
-img {
-    height: 280px;
+label {
+    -webkit-perspective: 1000px;
+    perspective: 1000px;
+    -webkit-transform-style: preserve-3d;
+    transform-style: preserve-3d;
+    display: block;
+    width: 200px;
+    height: 200px;
+    cursor: pointer;
+    font-size: 3rem;
+    color: gray;
 }
 
-.hobbie {
-    height: 72px;
+.card {
+    position: relative;
+    height: 100%;
+    width: 100%;
+    -webkit-transform-style: preserve-3d;
+    transform-style: preserve-3d;
+    -webkit-transition: all 600ms;
+    transition: all 600ms;
+    z-index: 20;
+    border:solid gray 1px;
+    border-radius: 50%;
+}
+
+    .card div {
+        position: absolute;
+        height: 100%;
+        width: 100%;
+        text-align: center;
+        line-height: 200px;
+        -webkit-backface-visibility: hidden;
+        backface-visibility: hidden;
+        border-radius: 2px;
+        display: flex;
+    }
+
+    .card .back {
+        -webkit-transform: rotateX(180deg);
+        transform: rotateX(180deg);
+        margin: auto;
+    }
+
+    .card .front p {
+        margin: auto;
+    }
+
+label:hover .card {
+    -webkit-transform: rotateX(20deg);
+    transform: rotateX(20deg);
+    box-shadow: 0 10px 10px rgba(50,50,50,.2);
+    color: black;
+    border-color: black;
+}
+
+input {
+    display: none;
+}
+
+:checked + .card {
+    transform: rotateX(180deg);
+    -webkit-transform: rotateX(180deg);
+}
+
+label:hover :checked + .card {
+    transform: rotateX(160deg);
+    -webkit-transform: rotateX(160deg);
+    box-shadow: 0 20px 20px rgba(255,255,255,.2);
 }
 
 .container {
     display: grid;
     justify-items: center;
     align-items: center;
-    grid-template-columns: 280px 280px 280px 280px;
-    grid-auto-rows: 1fr;
-    object-fit: cover;
+    grid-template-columns: repeat(4,1fr);
     grid-gap: 2rem;
 }
 
+.item{
+    height: 150px;
+    width: 150px;
+    display: flex;
+}
+
+.hobbie {
+    height: 72px;
+    margin: auto;
+    font-size: 3rem;
+    color: slategray;
+}
+
 @media only screen and (max-width: 1200px) {
-    img {
-        height: 180px;
-    }
     .hobbie {
         height: 56px;
-    }
-    .container {
-        grid-template-columns: 180px 180px 180px 180px;
     }
 }
 
 @media only screen and (max-width: 800px) {
-    img {
-        height: 160px;
-    }
     .hobbie {
         height: 48px;
     }
