@@ -6,7 +6,7 @@
     "start": "ng serve",
     "build": "ng build",
     "lint": "ng lint",
-    "deploy": "ng build --prod --base-href 'https://unmateo.github.io/' && ngh --branch=master --dir=dist/unmateo"
+    "deploy": "ng build --prod --base-href=https://unmateo.github.io && ngh --branch=master --dir=dist/unmateo"
   },
   "private": true,
   "dependencies": {
