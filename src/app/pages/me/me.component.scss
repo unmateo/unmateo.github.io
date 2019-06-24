@@ -45,19 +45,17 @@ label {
 }
 
 label:hover .card {
-    -webkit-transform: rotateX(20deg);
     transform: rotateX(20deg);
-    box-shadow: 0 10px 10px rgba(50,50,50,.2);
+    box-shadow: 0 5px 5px slategray;
 }
 
 :checked + .card {
     transform: rotateX(180deg);
-    -webkit-transform: rotateX(180deg);
 }
 
 label:hover :checked + .card {
     transform: rotateX(160deg);
-    box-shadow: 0 10px 10px slategray;
+    box-shadow: 0 5px 5px slategray;
 }
 
 .container {
