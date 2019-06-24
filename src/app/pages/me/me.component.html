@@ -1,3 +1,5 @@
   <div class="container">
-    <app-me-card [name]="hobbie" *ngFor="let hobbie of hobbies" (event)="verify($event)"></app-me-card>
+    <app-me-card [name]="hobbie" *ngFor="let hobbie of hobbies.slice(0,4)" (event)="verify($event)"></app-me-card>
+    <img class="cell-size" src="assets/icons/mateo.gif"/>
+    <app-me-card [name]="hobbie" *ngFor="let hobbie of hobbies.slice(4,8)" (event)="verify($event)"></app-me-card>
   </div>

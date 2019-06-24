@@ -1,4 +1,4 @@
-import { Component, OnInit, AfterViewInit } from '@angular/core';
+import { Component, OnInit } from '@angular/core';
 import { MeCardComponent } from './me-card/me-card.component';
 
 @Component({
@@ -6,42 +6,40 @@ import { MeCardComponent } from './me-card/me-card.component';
   templateUrl: './me.component.html',
   styleUrls: ['./me.component.scss']
 })
-export class MeComponent implements OnInit, AfterViewInit {
+export class MeComponent implements OnInit {
 
-  hobbies = ["bike", "boat", "book", "forest", "mateo"]
+  hobbies = ["bike", "boat", "book", "forest","music","travel","vegan","coding"];
   lastCard: string;
 
-  constructor() {}
+  constructor() {
+    this.shuffle(this.hobbies);
+  }
 
   ngOnInit() {
+    
   }
-  
 
-  ngAfterViewInit(): void {
-    this.shuffleItems();
-}
-  shuffleItems():void {
-    var parent = document.getElementsByClassName("container")[0];
-    var divs = parent.children;
-    var frag = document.createDocumentFragment();
-    while (divs.length) {
-      frag.appendChild(divs[Math.floor(Math.random() * divs.length)]);
-    }
-    parent.appendChild(frag);
+  shuffle(a: Array<string>){
+      var j, x, i;
+      for (i = a.length - 1; i > 0; i--) {
+          j = Math.floor(Math.random() * (i + 1));
+          x = a[i];
+          a[i] = a[j];
+          a[j] = x;
+      }
+      return a;
   }
+
 
   verify(card: MeCardComponent): void{
     if (!this.lastCard){
       this.lastCard = card.name;
-      console.log("no lastCard");
       return
     }
     if (card.name == this.lastCard){
-      console.log("well done!");
       this.lastCard = undefined;
       return
     } else{
-      console.log("nope");
       card.flip();
     }
   }

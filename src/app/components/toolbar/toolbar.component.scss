@@ -36,3 +36,13 @@ a.active {
         padding-bottom: 14px;
     }
 }
+
+@media only screen and (max-width: 400px) {
+    .mat-button {
+        font-size: 1.5rem;
+        padding: 0.5rem;
+    }
+    mat-toolbar{
+        margin-bottom: 30px;
+    }
+}

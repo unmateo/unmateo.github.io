@@ -3,14 +3,16 @@
 
 html {
     font-family: 'Roboto', serif;
-    font-size: 14px
+    font-size: 14px;
+    border: solid black 1px;
+    margin: 5px;
 }
 body {
-    margin: unset;
+    margin: auto;
     
 }
 
-@media only screen and (max-width: 1200px) {
+@media only screen and (max-width: 400px) {
     html {
         font-size: 12px;
     }
