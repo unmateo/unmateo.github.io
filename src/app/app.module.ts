@@ -14,6 +14,8 @@ import { JobComponent } from './pages/experience/job.component';
 import { RingComponent } from './pages/knowledge/ring/ring.component';
 import { RingQuarterComponent } from './pages/knowledge/ring/ring-quarter.component';
 import { MeCardComponent } from './pages/me/me-card/me-card.component';
+import { ServiceWorkerModule } from '@angular/service-worker';
+import { environment } from '../environments/environment';
 
 
 @NgModule({
@@ -34,6 +36,7 @@ import { MeCardComponent } from './pages/me/me-card/me-card.component';
     BrowserModule,
     AppRoutingModule,
     MaterialModule,
+    ServiceWorkerModule.register('ngsw-worker.js', { enabled: environment.production }),
   ],
   providers: [],
   bootstrap: [AppComponent]
