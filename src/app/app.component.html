@@ -1,5 +1,4 @@
 <app-toolbar></app-toolbar>    
-<!-- <app-contact></app-contact> -->
-<div id="content">
+<div id="content" (swipe)="onSwipe($event)">
     <router-outlet></router-outlet>
 </div>
