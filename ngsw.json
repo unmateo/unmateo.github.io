@@ -1,6 +1,6 @@
 {
   "configVersion": 1,
-  "timestamp": 1561505701872,
+  "timestamp": 1561512893434,
   "index": "https://unmateo.github.io/index.html",
   "assetGroups": [
     {
@@ -10,10 +10,10 @@
       "urls": [
         "https://unmateo.github.io/favicon.ico",
         "https://unmateo.github.io/index.html",
-        "https://unmateo.github.io/main.9a090a96839b7ad2e795.js",
+        "https://unmateo.github.io/main.92602b0f945f3675798c.js",
         "https://unmateo.github.io/polyfills.3bfd66addbd0d2814591.js",
         "https://unmateo.github.io/runtime.ec2944dd8b20ec099bf3.js",
-        "https://unmateo.github.io/styles.4bb20daa651d3298e85d.css"
+        "https://unmateo.github.io/styles.44e220d000281543c8ac.css"
       ],
       "patterns": []
     },
@@ -109,11 +109,11 @@
     "https://unmateo.github.io/assets/mateo/mateo-96x96.png": "0ece3f55c24f27b71ab92125d654d6fef93b26ab",
     "https://unmateo.github.io/assets/unmateo-resume.pdf": "e70aca883b9e68e6a3f18a01254993dac6a70e14",
     "https://unmateo.github.io/favicon.ico": "7c1fe7205c4d2d194863de4a3ba6b94f2fbd2bf0",
-    "https://unmateo.github.io/index.html": "50771da832e202264cbbcbebd3da1e424511aeaa",
-    "https://unmateo.github.io/main.9a090a96839b7ad2e795.js": "7dc99a0272554f12ac308ff911d85630e746d949",
+    "https://unmateo.github.io/index.html": "a9476f87750934a0f19eaedbd5e601434d7f9553",
+    "https://unmateo.github.io/main.92602b0f945f3675798c.js": "c899ad26cd8677b952673a751db4f1e6c0773c27",
     "https://unmateo.github.io/polyfills.3bfd66addbd0d2814591.js": "6946e10a03311677a01490b8e91741668e64e17e",
     "https://unmateo.github.io/runtime.ec2944dd8b20ec099bf3.js": "b62956c2192bfe5516d6374e753773901ed50ec5",
-    "https://unmateo.github.io/styles.4bb20daa651d3298e85d.css": "75638603bf73e8029e9bcfad572db2288f887554"
+    "https://unmateo.github.io/styles.44e220d000281543c8ac.css": "73ecba7271a19c6c22ff5bb692ee5ef26d279a65"
   },
   "navigationUrls": [
     {
