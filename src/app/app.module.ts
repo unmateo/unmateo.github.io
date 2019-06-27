@@ -17,6 +17,19 @@ import { MeCardComponent } from './pages/me/me-card/me-card.component';
 import { ServiceWorkerModule } from '@angular/service-worker';
 import { environment } from '../environments/environment';
 
+import { HAMMER_GESTURE_CONFIG, HammerGestureConfig } from '@angular/platform-browser';
+
+
+export class MyHammerConfig extends HammerGestureConfig {
+  // allows vertical scrol and text selection
+    overrides = <any> {
+      'pinch': { enable: false },
+      'rotate': { enable: false }
+    }
+    options = {
+      cssProps : {userSelect: false}
+    }
+}
 
 @NgModule({
   declarations: [
@@ -38,7 +51,9 @@ import { environment } from '../environments/environment';
     MaterialModule,
     ServiceWorkerModule.register('ngsw-worker.js', { enabled: environment.production }),
   ],
-  providers: [],
+  providers: [{
+    provide: HAMMER_GESTURE_CONFIG,
+    useClass: MyHammerConfig}],
   bootstrap: [AppComponent]
 })
 export class AppModule { }
