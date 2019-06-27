@@ -1,6 +1,6 @@
 .cell-size {
-    width: 200px;
-    height: 200px;
+    width: 160px;
+    height: 160px;
 }
 
 input {
@@ -67,39 +67,27 @@ label:hover :checked + .card {
 }
 
 .hobbie {
-    height: 72px;
+    width: 35%;
     margin: auto;
 }
 
-@media only screen and (max-width: 1200px) {
-    .hobbie {
-        height: 56px;
-    }
-}
-
 @media only screen and (max-width: 800px) {
-    .hobbie {
-        height: 48px;
-    }
     .cell-size {
-        width: 150px;
-        height: 150px;
+        width: 120px;
+        height: 120px;
     }
 }
 
 @media only screen and (max-width: 600px) {
     .cell-size {
-        width: 120px;
-        height: 120px;
+        width: 100px;
+        height: 100px;
     }
     .container {
         grid-gap: 1rem;
     }
 }
 @media only screen and (max-width: 400px) {
-    .hobbie {
-        height: 32px;
-    }
     .cell-size {
         width: 80px;
         height: 80px;
