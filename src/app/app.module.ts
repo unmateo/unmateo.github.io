@@ -19,15 +19,19 @@ import { environment } from '../environments/environment';
 
 import { HAMMER_GESTURE_CONFIG, HammerGestureConfig } from '@angular/platform-browser';
 
+import { TouchInput } from 'hammerjs';
+
+
 
 export class MyHammerConfig extends HammerGestureConfig {
-  // allows vertical scrol and text selection
+  // allows vertical scroll
     overrides = <any> {
       'pinch': { enable: false },
       'rotate': { enable: false }
     }
     options = {
-      cssProps : {userSelect: false}
+      cssProps: {userSelect: false},  // allows text selection 
+      inputClass: TouchInput  // disables event capturing on non-touchable screens 
     }
 }
 
