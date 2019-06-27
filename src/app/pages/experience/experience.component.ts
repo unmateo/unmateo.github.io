@@ -6,6 +6,7 @@ import { Job } from 'src/app/models/job.model';
   templateUrl: './experience.component.html',
   styleUrls: ['./experience.component.scss']
 })
+
 export class ExperienceComponent implements OnInit {
   jobs: Array<Job>;
   
@@ -13,11 +14,11 @@ export class ExperienceComponent implements OnInit {
 
   ngOnInit() {
     this.jobs = [
-    new Job("Leafnoise", "Jun 2018 - Present", "Software Engineer", "Python, Angular, Flask, Redis, MongoDB", 'left', '#06aa56'),
-    new Job("Hamburg Süd", "Jan 2015 - Jun 2018", "IT 3rd level support", "Active Directory, Powershell", 'right', '#e00606'),
-    new Job("Ministerio de Agricultura", "Jan 2014 - Jan 2015", "IT 2nd level support", "Printers, Installation, Migrations", 'left'),
-    new Job("Telecentro", "Jul 2013 - Jan 2014", "IT remote 2nd level support", "Internet services", 'right'),
-    new Job("Globant", "Feb 2013 - Jun 2014", "Trainee", "Java development", 'left'),
+      new Job("Leafnoise", "Jun 2018 - Present", "Software Engineer", "Project leader at national government office. Used multiple technologies including Python, Angular, Flask, Redis and Docker. Responsible for development, deployment and maintenance processes.", 'left', '#06aa56'),
+      new Job("Hamburg Süd", "Jan 2015 - Jun 2018", "IT & Facilities Support", "Worked on the team responsible for local IT & facilities operations. Active Directive management, , software implementations, purchases, data center support, OS installations and device management.", 'right', '#e00606'),
+      new Job("Ministerio de Agricultura", "Jan 2014 - Jan 2015", "IT 2nd Level Support", "Software installations, backups, OS migrations", 'left'),
+      new Job("Telecentro", "Jul 2013 - Jan 2014", "IT Remote Support", "Telephonic support agent for internet services provider.", 'right'),
+      new Job("Globant", "Feb 2013 - May 2013", "Trainee Developer", "Participated on a Java development training program.", 'left'),
     ]
   }
 
