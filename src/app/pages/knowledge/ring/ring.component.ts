@@ -7,11 +7,16 @@ import { Component, OnInit, Input } from '@angular/core';
 })
 export class RingComponent implements OnInit {
   
-  @Input() colors: Array<string> = ["4CC790","eb992e","b24cc7","2e90eb"];
+  @Input() colors: Array<string>;
+  @Input() color: string;
+  @Input() icon: string;
 
   constructor() { }
 
   ngOnInit() {
+    if (this.color){
+      this.colors = [this.color, this.color, this.color, this.color]
+    }
   }
 
 }
