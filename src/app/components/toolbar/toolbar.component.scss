@@ -6,7 +6,7 @@ mat-toolbar {
     align-items: center;
     grid-template-columns: 1fr 1fr;
     margin-top: 20px;
-    margin-bottom: 60px;
+    margin-bottom: 30px;
     padding: 0;
     
 }
@@ -41,8 +41,5 @@ a.active {
     .mat-button {
         font-size: 1.5rem;
         padding: 0.5rem;
-    }
-    mat-toolbar{
-        margin-bottom: 30px;
     }
 }
