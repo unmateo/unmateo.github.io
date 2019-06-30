@@ -10,6 +10,9 @@ export class RingComponent implements OnInit {
   @Input() colors: Array<string>;
   @Input() color: string;
   @Input() icon: string;
+  @Input() title: string;
+  @Input() description: string;
+  
   @Output() clickEvent =  new EventEmitter<RingComponent>();
 
   private originalIcon: string;

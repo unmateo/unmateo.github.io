@@ -1,12 +1,7 @@
 <div class="container">
-    <app-ring (clickEvent)="ringClicked($event)" [icon]="'assets/icons/academic.png'" [color]="colors[0]" [ngClass]="{smaller: centerHijacked}"></app-ring>
-    <div></div>
-    <app-ring (clickEvent)="ringClicked($event)" [icon]="'assets/icons/diploma.png'" [color]="colors[1]" [ngClass]="{smaller: centerHijacked}"></app-ring>
-    <div></div>
-    <app-ring (click)="centerClicked()" [icon]="'assets/icons/brain.png'" [colors]="colors" [ngClass]="{bigger: centerHijacked}" #center></app-ring>
-    <div></div>
-    <app-ring (clickEvent)="ringClicked($event)" [icon]="'assets/icons/coding.png'" [color]="colors[2]" [ngClass]="{smaller: centerHijacked}"></app-ring>
-    <div></div>
-    <app-ring (clickEvent)="ringClicked($event)" [icon]="'assets/icons/language-skills.png'" [color]="colors[3]" [ngClass]="{smaller: centerHijacked}"></app-ring>
+    <app-ring *ngFor="let ring of rings" class="left" (clickEvent)="ringClicked($event)" [icon]="ring.icon" [title]="ring.title" [color]="ring.color" [description]="ring.description" ></app-ring>
+    <div class="center">
+        <app-knowledge-description *ngIf="centerHijacked" [title]="center.title" [description]="center.description" ></app-knowledge-description>
+        <app-ring [ngClass]="{hidden: centerHijacked}" class="center-ring" [icon]="'assets/icons/brain.png'" [colors]="colors" #center></app-ring>
+    </div>
 </div>
-

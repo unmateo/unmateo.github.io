@@ -20,6 +20,7 @@ import { environment } from '../environments/environment';
 import { HAMMER_GESTURE_CONFIG, HammerGestureConfig } from '@angular/platform-browser';
 
 import { TouchInput } from 'hammerjs';
+import { KnowledgeDescription } from './pages/knowledge/description/description.component';
 
 
 
@@ -47,7 +48,8 @@ export class MyHammerConfig extends HammerGestureConfig {
     JobComponent,
     RingComponent,
     RingQuarterComponent,
-    MeCardComponent
+    MeCardComponent,
+    KnowledgeDescription
   ],
   imports: [
     BrowserModule,

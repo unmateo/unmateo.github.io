@@ -1,60 +1,72 @@
 .container {
     display: grid;
-    grid-template-columns: repeat(3,1fr);
-    grid-template-rows: repeat(3,1fr);
     justify-items: center;
     align-items: center;
+    margin-top: 50px;
+    grid-gap: 20px;
 }
 
-app-ring {
-    position: relative;
-    width: 160px;
-    height: 160px;
+
+.left {
+    width: 150px;
+    height: 150px;
+    grid-column-end: 1;
+}
+.center {
+    grid-column-start: 2;
+    grid-row-start: 1;
+    grid-row-end: 5;
+    margin-left: 100px;
+    width: 300px;
+    height: 100%;
+    display: flex;
 }
 
-.bigger {
-    width: 240px;
-    height: 240px;
+app-knowledge-description {
 }
 
-.smaller {
-    width: 120px;
-    height: 120px;
+.center-ring {
+    width: 300px;
+    height: 300px;
+    align-self: center;
 }
+
+.hidden { display: none}
 
 @media only screen and (max-width: 800px) {
-    app-ring {
-        width: 120px;
-        height: 120px;
+
+    .container {
+        margin-top: 0;
     }
 
-    .bigger {
-        width: 160px;
-        height: 160px;
+    .left {
+        width: 100px;
+        height: 100px;
+    }
+    .center {
+        margin-left: 40px;
+        width: 200px;
     }
     
-    .smaller {
-        width: 80px;
-        height: 80px;
+    .center-ring {
+        width: 200px;
+        height: 200px;
     }
 }
 
 @media only screen and (max-width: 400px) {
-    app-ring {
+
+    .left {
         width: 80px;
         height: 80px;
     }
-
-    .bigger {
-        width: 100px;
-        height: 100px;
+    .center {
+        margin-left: 10px;
+        width: 140px;
     }
     
-    .smaller {
-        width: 60px;
-        height: 60px;
-    }
-    .container {
-        grid-gap: 0;
+    .center-ring {
+        width: 120px;
+        height: 120px;
     }
 }
