@@ -5,17 +5,37 @@
     justify-items: center;
     align-items: center;
 }
+
 app-ring {
     position: relative;
     width: 160px;
     height: 160px;
 }
 
+.bigger {
+    width: 240px;
+    height: 240px;
+}
+
+.smaller {
+    width: 120px;
+    height: 120px;
+}
 
 @media only screen and (max-width: 800px) {
     app-ring {
         width: 120px;
         height: 120px;
+    }
+
+    .bigger {
+        width: 160px;
+        height: 160px;
+    }
+    
+    .smaller {
+        width: 80px;
+        height: 80px;
     }
 }
 
@@ -23,6 +43,16 @@ app-ring {
     app-ring {
         width: 80px;
         height: 80px;
+    }
+
+    .bigger {
+        width: 100px;
+        height: 100px;
+    }
+    
+    .smaller {
+        width: 60px;
+        height: 60px;
     }
     .container {
         grid-gap: 0;

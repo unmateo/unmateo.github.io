@@ -1,12 +1,12 @@
 <div class="container">
-    <app-ring [icon]="'assets/icons/academic.png'" [color]="colors[0]"></app-ring>
+    <app-ring (clickEvent)="ringClicked($event)" [icon]="'assets/icons/academic.png'" [color]="colors[0]" [ngClass]="{smaller: centerHijacked}"></app-ring>
     <div></div>
-    <app-ring [icon]="'assets/icons/diploma.png'" [color]="colors[1]"></app-ring>
+    <app-ring (clickEvent)="ringClicked($event)" [icon]="'assets/icons/diploma.png'" [color]="colors[1]" [ngClass]="{smaller: centerHijacked}"></app-ring>
     <div></div>
-    <app-ring [icon]="'assets/icons/brain.png'" [colors]="colors"></app-ring>
+    <app-ring (click)="centerClicked()" [icon]="'assets/icons/brain.png'" [colors]="colors" [ngClass]="{bigger: centerHijacked}" #center></app-ring>
     <div></div>
-    <app-ring [icon]="'assets/icons/coding.png'" [color]="colors[2]"></app-ring>
+    <app-ring (clickEvent)="ringClicked($event)" [icon]="'assets/icons/coding.png'" [color]="colors[2]" [ngClass]="{smaller: centerHijacked}"></app-ring>
     <div></div>
-    <app-ring [icon]="'assets/icons/language-skills.png'" [color]="colors[3]"></app-ring>
+    <app-ring (clickEvent)="ringClicked($event)" [icon]="'assets/icons/language-skills.png'" [color]="colors[3]" [ngClass]="{smaller: centerHijacked}"></app-ring>
 </div>
 

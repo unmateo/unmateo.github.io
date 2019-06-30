@@ -1,4 +1,4 @@
-import { Component, OnInit } from '@angular/core';
+import { Component } from '@angular/core';
 import { MeCardComponent } from './me-card/me-card.component';
 
 @Component({
@@ -6,17 +6,13 @@ import { MeCardComponent } from './me-card/me-card.component';
   templateUrl: './me.component.html',
   styleUrls: ['./me.component.scss']
 })
-export class MeComponent implements OnInit {
+export class MeComponent {
 
   hobbies = ["bike", "boat", "book", "forest","music","travel","vegan","coding"];
   lastCard: string;
 
   constructor() {
     this.shuffle(this.hobbies);
-  }
-
-  ngOnInit() {
-    
   }
 
   shuffle(a: Array<string>){

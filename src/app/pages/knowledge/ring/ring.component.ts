@@ -1,4 +1,4 @@
-import { Component, OnInit, Input } from '@angular/core';
+import { Component, OnInit, Input, Output, HostListener, EventEmitter } from '@angular/core';
 
 @Component({
   selector: 'app-ring',
@@ -10,13 +10,31 @@ export class RingComponent implements OnInit {
   @Input() colors: Array<string>;
   @Input() color: string;
   @Input() icon: string;
+  @Output() clickEvent =  new EventEmitter<RingComponent>();
 
-  constructor() { }
+  private originalIcon: string;
+  private originalColors: Array<string>;
+
 
   ngOnInit() {
+
+    this.originalIcon = this.icon;
     if (this.color){
-      this.colors = [this.color, this.color, this.color, this.color]
+      this.setColor(this.color)
     }
+    this.originalColors = this.colors;
+  }
+
+  setColor(color?:string){
+    this.colors = color? [color, color, color, color]:this.originalColors;
+  }
+
+  setIcon(icon?: string){
+    this.icon = icon? icon:this.originalIcon;
+  }
+
+  @HostListener("click") onClick(){
+    this.clickEvent.emit(this);
   }
 
 }
