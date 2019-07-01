@@ -2,13 +2,11 @@ import { Component, Input } from '@angular/core';
 
 @Component({
   selector: 'app-knowledge-description',
-  template: '<h2>{{ title }}</h2><p> {{ description }} </p>'
+  templateUrl: './description.component.html',
+  styleUrls: ['./description.component.scss']
 })
 
 export class KnowledgeDescription {
-  
   @Input() color: string;
   @Input() title: string;
-  @Input() description: string;
-  
 }

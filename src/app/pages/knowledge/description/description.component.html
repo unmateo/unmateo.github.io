@@ -1,0 +1,32 @@
+<h2> {{ title }} </h2>
+<div *ngIf="title === 'Academic'">
+    <br>
+    <p>Universidad de Buenos Aires</p>
+    <p>FIUBA (Engineering School)</p>
+    <p>- Computer Engineering </p>
+    <p class="date"> (2016-present) - 40% </p>
+    <p>- Power Engineering </p>
+    <p class="date"> (2011-2016) - 40% </p>
+</div>
+<div *ngIf="title === 'Certificates'">
+    <br>
+    <p>ICND (Interconnecting Cisco Network Devices) I & II</p>
+    <p>MS-10962 (Advanced Powershell Scripting)</p>
+</div>
+<div *ngIf="title === 'Coding'">
+    <br>
+    <p>Python, Flask</p>
+    <p>Javascript, HTML, CSS </p>
+    <p>Typescript, Angular, SCSS</p>
+    <p>Docker, Redis</p>
+    <p>Git, Linux</p>
+</div>
+<div *ngIf="title === 'Languages'">
+    <br>
+    <p>Spanish: native</p>
+    <div class="progressbar"><div style="width: 100%;"></div></div><br>
+    <p>English: CAE, IGCSE</p>
+    <div class="progressbar"><div style="width: 80%;"></div></div><br>
+    <p>German: onDAF B1</p>
+    <div class="progressbar"><div style="width: 30%;"></div></div>
+</div>

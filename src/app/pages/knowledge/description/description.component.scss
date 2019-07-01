@@ -1,0 +1,21 @@
+img.language{
+  width:80%;
+}
+
+.date {
+  font-style: italic;
+  padding-left: 2rem;
+}
+
+
+.progressbar {
+  border: 3px solid gray;
+  border-radius: 10px;
+  width: 100%;
+  height: 10px; 
+}
+
+.progressbar > div {
+  background-color: gray;
+  height: 10px;
+}

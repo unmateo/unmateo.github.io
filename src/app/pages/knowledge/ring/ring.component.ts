@@ -11,7 +11,6 @@ export class RingComponent implements OnInit {
   @Input() color: string;
   @Input() icon: string;
   @Input() title: string;
-  @Input() description: string;
   
   @Output() clickEvent =  new EventEmitter<RingComponent>();
 
@@ -29,7 +28,12 @@ export class RingComponent implements OnInit {
   }
 
   setColor(color?:string){
-    this.colors = color? [color, color, color, color]:this.originalColors;
+    if (color){
+      this.color = color;
+      this.colors = [color, color, color, color]
+    } else {
+      this.colors = this.originalColors;
+    }
   }
 
   setIcon(icon?: string){
