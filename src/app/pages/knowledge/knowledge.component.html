@@ -2,6 +2,6 @@
     <app-ring *ngFor="let ring of rings" class="left" (clickEvent)="ringClicked($event)" [icon]="ring.icon" [title]="ring.title" [color]="ring.color" ></app-ring>
     <div class="center">
         <app-knowledge-description *ngIf="centerHijacked" [title]="center.title" ></app-knowledge-description>
-        <app-ring [ngClass]="{hidden: centerHijacked}" class="center-ring" [icon]="'assets/icons/brain.png'" [colors]="colors" #center></app-ring>
+        <app-ring [ngClass]="{hidden: centerHijacked}" class="center-ring" [icon]="'assets/icons/brain.png'" [colors]="colors" #center [selected]="true"></app-ring>
     </div>
 </div>

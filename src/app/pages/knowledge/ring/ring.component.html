@@ -1,5 +1,5 @@
 
-<div class="container">
+<div [ngClass]="{'container':true,'normal-size':!selected,'bigger-size':selected}">
   <app-ring-quarter [color]="colors[1]" [offset]="''"></app-ring-quarter>
   <app-ring-quarter [color]="colors[0]" [offset]="'25'"></app-ring-quarter>
   <app-ring-quarter [color]="colors[2]" [offset]="'50'"></app-ring-quarter>

@@ -1,9 +1,19 @@
 .container {
   position: relative;
-  width: inherit;
-  height: inherit;
   display: flex;
 }
+
+.normal-size {
+  width: 100%;
+  height: 100%;
+}
+
+.bigger-size {
+  width: 130%;
+  height: 130%;
+  margin: -15%;
+}
+
 img {
   width: 40%;
   margin: auto;

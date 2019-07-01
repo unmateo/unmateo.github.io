@@ -11,12 +11,13 @@ export class RingComponent implements OnInit {
   @Input() color: string;
   @Input() icon: string;
   @Input() title: string;
+  @Input() selected:boolean = false;
   
   @Output() clickEvent =  new EventEmitter<RingComponent>();
 
   private originalIcon: string;
   private originalColors: Array<string>;
-
+  
 
   ngOnInit() {
 
@@ -41,6 +42,7 @@ export class RingComponent implements OnInit {
   }
 
   @HostListener("click") onClick(){
+    this.selected = true;
     this.clickEvent.emit(this);
   }
 

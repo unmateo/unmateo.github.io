@@ -11,6 +11,7 @@ export class KnowledgeComponent {
   @ViewChild('center', {static:false})
   center: RingComponent;
   centerHijacked : boolean = false
+  lastClicked: RingComponent;
 
   colors = ["4CC790","eb992e","b24cc7","2e90eb"]
   rings = [
@@ -21,8 +22,11 @@ export class KnowledgeComponent {
   ]
 
   ringClicked(ring: RingComponent): void{
+    if (this.lastClicked===ring) return;
+    if (this.lastClicked) {this.lastClicked.selected=false}
     this.center.title = ring.title;
     this.centerHijacked = true;
+    this.lastClicked = ring;
   }
 
 }
