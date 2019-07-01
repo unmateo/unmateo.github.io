@@ -1,3 +1,8 @@
+:host {
+  min-width: 80%;
+  margin-left: 80px;
+}
+
 img.language{
   width:80%;
 }
@@ -6,7 +11,6 @@ img.language{
   font-style: italic;
   padding-left: 2rem;
 }
-
 
 .progressbar {
   border: 3px solid gray;
@@ -18,4 +22,16 @@ img.language{
 .progressbar > div {
   background-color: gray;
   height: 10px;
+}
+
+@media only screen and (max-width: 800px) {
+  :host {
+    margin-left: 30px;
+  }
+}
+
+@media only screen and (max-width: 400px) {
+  :host {
+    margin-left: 0px;
+  }
 }

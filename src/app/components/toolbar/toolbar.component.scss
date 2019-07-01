@@ -5,10 +5,7 @@ mat-toolbar {
     justify-items: center;
     align-items: center;
     grid-template-columns: 1fr 1fr;
-    margin-top: 20px;
-    margin-bottom: 30px;
-    padding: 0;
-    
+    padding: 10px;
 }
 .mat-toolbar-row, .mat-toolbar-single-row {
     height: unset;
