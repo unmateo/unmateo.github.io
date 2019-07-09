@@ -21,4 +21,13 @@ export class HomeComponent implements OnInit {
     return Math.abs(ageDate.getUTCFullYear() - 1970);
 }
 
+download() {
+  let downloadEvent = {
+    hitType: 'event',
+    eventCategory: 'Download',
+    eventAction: 'resume',
+  };
+  (<any>window).ga('send', downloadEvent);
+}
+
 }
