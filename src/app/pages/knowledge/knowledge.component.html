@@ -1,7 +1,27 @@
 <div class="container">
-    <app-ring *ngFor="let ring of rings" class="left" (clickEvent)="ringClicked($event)" [icon]="ring.icon" [title]="ring.title" [color]="ring.color" ></app-ring>
+    <app-ring *ngFor="let ring of rings" class="left" 
+        (clickEvent)="ringClicked($event)" 
+        [icon]="ring.icon" 
+        [title]="ring.title" 
+        [color]="ring.color" 
+        trackOnClick 
+        trackOnClickCategory="Knowledge" 
+        trackOnClickAction="ItemClicked" 
+        [trackOnClickLabel]="ring.title">
+    </app-ring>
     <div class="center">
         <app-knowledge-description *ngIf="centerHijacked" [title]="center.title" ></app-knowledge-description>
-        <app-ring [ngClass]="{hidden: centerHijacked}" class="center-ring" [icon]="'assets/icons/brain.png'" [colors]="colors" #center [selected]="true"></app-ring>
+        <app-ring 
+            #center
+            class="center-ring" 
+            [ngClass]="{hidden: centerHijacked}" 
+            [icon]="'assets/icons/brain.png'" 
+            [colors]="colors" 
+            [selected]="true"
+            trackOnClick 
+            trackOnClickCategory="Knowledge" 
+            trackOnClickAction="ItemClicked" 
+            trackOnClickLabel="center">
+        </app-ring>
     </div>
 </div>

@@ -1,5 +1,6 @@
 import { Component } from '@angular/core';
 import { Router, NavigationEnd } from '@angular/router';
+import { AnalyticsService } from './services/analytics.service';
 
 @Component({
   selector: 'app-root',
@@ -9,18 +10,16 @@ import { Router, NavigationEnd } from '@angular/router';
 export class AppComponent {
   title = 'unmateo';
 
-  constructor(private router: Router){
-    // send router events to Google Analytics
+  constructor(private router: Router, private analytics: AnalyticsService){
     this.router.events.subscribe(event => {
       if (event instanceof NavigationEnd) {
-        (<any>window).ga('set', 'page', event.urlAfterRedirects);
-        (<any>window).ga('send', 'pageview');
+        analytics.trackPageView(event.urlAfterRedirects);
       }
     });
   }
 
 
-  onSwipe(evt) {
+  onSwipe(evt: any) {
     const direction = Math.abs(evt.deltaX) > 40 ? (evt.deltaX > 0 ? -1 : 1): 0;
     if (!direction){console.log("nope");return};
     this.navigate(direction);

@@ -1,7 +1,10 @@
 <mat-toolbar>
     <app-contact></app-contact>
   <div class="links">
-    <a class="mat-button" *ngFor="let link of navLinks" routerLinkActive="active" [routerLink]="link.path">{{ link.data.label }}</a>
+    <a class="mat-button" *ngFor="let link of navLinks" routerLinkActive="active" [routerLink]="link.path"
+      trackOnClick trackOnClickCategory="NavLinks" trackOnClickAction="LinkClicked" [trackOnClickLabel]="link.data.label">
+      {{ link.data.label }} 
+    </a>
   </div>
   
 </mat-toolbar>

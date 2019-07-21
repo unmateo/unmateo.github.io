@@ -1,6 +1,17 @@
 <h2> Hi there! </h2>
   <p>  I've built this site so you can learn a few things about me, but mostly to learn web technologies.  </p>
-  <p>  If you'd rather download a printable one page version of my resume, <a href="assets/unmateo-resume.pdf" alt="Mateo Harfuch - Resume" (click)="download()">click here</a>.</p>
+  <p>  If you'd rather download a printable one page version of my resume, 
+    <a 
+      download
+      href="assets/unmateo-resume.pdf" 
+      alt="Mateo Harfuch - Resume"
+      trackOnClick 
+      trackOnClickCategory="Home" 
+      trackOnClickAction="LinkClicked" 
+      trackOnClickLabel="resumeDownload">
+      click here
+    </a>.
+  </p>
 <h3> About me </h3>
   <p>  I'm {{age}}, argentinian, currently living in Buenos Aires.  </p>
   <p>  I'm passionate about engineering, understanding how things work and finding solutions.  </p>

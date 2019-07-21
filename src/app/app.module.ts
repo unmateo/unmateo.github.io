@@ -21,6 +21,7 @@ import { HAMMER_GESTURE_CONFIG, HammerGestureConfig } from '@angular/platform-br
 
 import { TouchInput } from 'hammerjs';
 import { KnowledgeDescription } from './pages/knowledge/description/description.component';
+import { TrackOnClickDirective } from './directives/track-on-click.directive';
 
 
 
@@ -49,7 +50,8 @@ export class MyHammerConfig extends HammerGestureConfig {
     RingComponent,
     RingQuarterComponent,
     MeCardComponent,
-    KnowledgeDescription
+    KnowledgeDescription,
+    TrackOnClickDirective
   ],
   imports: [
     BrowserModule,
