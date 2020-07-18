@@ -5,7 +5,7 @@ export const likes: Like[] = [
         what: "Python",
         whys: "Easy, open source, great community.",
         link: "https://www.python.org/",
-        tags: ["PYTHON", "SOFTWARE"]
+        tags: ["SOFTWARE"]
     }, {
         what: "FastAPI",
         whys: "The easiest and cleanest framework to develop a python API.",
@@ -20,12 +20,12 @@ export const likes: Like[] = [
         what: "Pytest",
         whys: "Simplest way of testing python apps.",
         link: "https://docs.pytest.org/en/stable/",
-        tags: ["PYTHON", "SOFTWARE"]
+        tags: ["PYTHON", "SOFTWARE", "TESTING"]
     }, {
         what: "Docker",
         whys: "Allows you to easily control and replicate your app's environment.",
         link: "https://www.docker.com/",
-        tags: ["DOCKER", "SOFTWARE"]
+        tags: ["SOFTWARE"]
     }, {
         what: "DEV",
         whys: "Great community of software developers.",

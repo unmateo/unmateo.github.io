@@ -7,9 +7,9 @@
             {{like.whys}}
         </p>
     </mat-card-content>
-    <mat-card-actions class="chips">
+    <mat-card-footer class="chips">
         <span class="chip" *ngFor="let tag of like.tags">
-            {{ tag | uppercase }}
+            {{ '#'+tag | lowercase }}
         </span>
-    </mat-card-actions>
+    </mat-card-footer>
 </mat-card>
