@@ -1,3 +1,4 @@
+import { LikesComponent } from './pages/likes/likes.component';
 import { NgModule } from '@angular/core';
 import { Routes, RouterModule } from '@angular/router';
 import { MeComponent } from './pages/me/me.component';
@@ -10,6 +11,7 @@ const routes: Routes = [
   { path: 'me', component: MeComponent, data: { label: 'Me'}},
   { path: 'experience', component: ExperienceComponent, data: { label: 'Experience'}},
   { path: 'knowledge', component: KnowledgeComponent, data: { label: 'Knowledge'}},
+  { path: 'likes', component: LikesComponent, data: { label: 'Likes'}},
   { path: '', redirectTo: 'home', pathMatch: 'full'},
 ];
 

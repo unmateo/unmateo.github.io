@@ -1,3 +1,5 @@
+import { LikeComponent } from './components/like/like.component';
+import { LikesComponent } from './pages/likes/likes.component';
 import { BrowserModule } from '@angular/platform-browser';
 import { NgModule } from '@angular/core';
 
@@ -42,6 +44,8 @@ export class MyHammerConfig extends HammerGestureConfig {
     AppComponent,
     MeComponent,
     HomeComponent,
+    LikesComponent,
+    LikeComponent,
     ContactComponent,
     ExperienceComponent,
     KnowledgeComponent,

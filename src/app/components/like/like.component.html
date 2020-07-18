@@ -1,0 +1,15 @@
+<mat-card>
+    <mat-card-title >
+        <a class="what" [href]="like.link" target="_blank">{{like.what}}</a>
+    </mat-card-title>
+    <mat-card-content>
+        <p>
+            {{like.whys}}
+        </p>
+    </mat-card-content>
+    <mat-card-actions class="chips">
+        <span class="chip" *ngFor="let tag of like.tags">
+            {{ tag | uppercase }}
+        </span>
+    </mat-card-actions>
+</mat-card>

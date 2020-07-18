@@ -1,16 +1,16 @@
 import { NgModule } from '@angular/core';
 
-import {
-  MatToolbarModule,
+import { MatToolbarModule, MatCardModule, MatButtonModule } from '@angular/material';
 
-} from '@angular/material';
+
+const modules = [
+  MatButtonModule,
+  MatCardModule,
+  MatToolbarModule,
+]
 
 @NgModule({
-  imports: [
-    MatToolbarModule,
-  ],
-  exports: [
-    MatToolbarModule,
-  ]
+  imports: modules,
+  exports: modules,
 })
 export class MaterialModule {}
