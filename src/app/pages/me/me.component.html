@@ -1,8 +1,4 @@
-  <div class="container">
-    <app-me-card [name]="hobbie" *ngFor="let hobbie of hobbies.slice(0,4)" (event)="verify($event)"
-    trackOnClick trackOnClickCategory="Me" trackOnClickAction="ItemClicked" [trackOnClickLabel]="hobbie"></app-me-card>
-    <img class="cell-size" src="assets/icons/mateo.gif" 
-    trackOnClick trackOnClickCategory="Me" trackOnClickAction="ItemClicked" trackOnClickLabel="me" />
-    <app-me-card [name]="hobbie" *ngFor="let hobbie of hobbies.slice(4,8)" (event)="verify($event)"
-    trackOnClick trackOnClickCategory="Me" trackOnClickAction="ItemClicked" [trackOnClickLabel]="hobbie"></app-me-card>
-  </div>
+<span class="me-section">knowledge</span>
+<app-knowledge></app-knowledge>
+<span class="me-section">hobbies</span>
+<app-hobbies></app-hobbies>

@@ -15,9 +15,9 @@ export class KnowledgeComponent {
 
   colors = ["4CC790","eb992e","b24cc7","2e90eb"]
   rings = [
+    {title: "Coding", icon: 'assets/icons/coding.png', color: this.colors[2]},
     {title: "Academic", icon: 'assets/icons/academic.png', color: this.colors[0]},
     {title: "Certificates", icon: 'assets/icons/diploma.png', color: this.colors[1]},
-    {title: "Coding", icon: 'assets/icons/coding.png', color: this.colors[2]},
     {title: "Languages", icon: 'assets/icons/language-skills.png', color: this.colors[3]},
   ]
 
