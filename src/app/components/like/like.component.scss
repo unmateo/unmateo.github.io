@@ -1,6 +1,10 @@
+mat-card-content {
+    margin-bottom: 0px;
+}
 .what {
     text-decoration: none;
     color: black;
+    font-size: large;
 }
 
 .chips {
@@ -12,4 +16,21 @@
     font-size: 12px;
     width: fit-content;
     margin: 2px;
+}
+.content {
+    line-height: 2.5ex;
+    height: 5ex;
+    overflow: hidden;
+}
+
+.avatar {
+    width: 32px;
+    height: 32px;
+}
+
+.header {
+    display: grid;
+    grid-template-columns: 40px 1fr;
+    align-items: center;
+    margin-bottom: 24px;
 }

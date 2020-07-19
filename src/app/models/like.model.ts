@@ -1,6 +1,7 @@
 export interface Like {
-  what: string;
-  whys: string;
+  icon: string;
   link: string;
   tags: string[];
+  what: string;
+  whys: string;
 }

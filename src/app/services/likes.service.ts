@@ -1,4 +1,4 @@
-import { likes } from './likes';
+import { likes } from './../../assets/likes/likes';
 import { Like } from './../models/like.model';
 import { Injectable } from '@angular/core';
 
