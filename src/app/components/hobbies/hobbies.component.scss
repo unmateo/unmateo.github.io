@@ -93,10 +93,10 @@ label:hover :checked + .card {
 }
 @media only screen and (max-width: 400px) {
     .cell-size {
-        width: 80px;
-        height: 80px;
+        width: 64px;
+        height: 64px;
     }
     .container {
-        grid-gap: 0.5rem;
+        grid-gap: 8px;
     }
 }

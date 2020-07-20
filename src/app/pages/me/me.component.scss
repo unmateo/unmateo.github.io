@@ -1,13 +1,22 @@
 :host {
     margin: 16px auto;
-    display: grid;
+    display: block;
     gap: 16px;
 }
-.me-section {
+.me-header {
+    display: block;
     text-align: center;
     font-size: x-large;
     text-transform: uppercase;
     background-color: seagreen;
     color: white;
     border-radius: 12px;
+}
+
+.me-section {
+    padding: 24px;
+    display: block;
+    @media only screen and (max-width: 600px) {
+        padding: 12px 0px;
+    }
 }
