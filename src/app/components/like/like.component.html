@@ -1,0 +1,12 @@
+<mat-card>
+    <div class="header">
+        <img class="avatar" [src]="'/assets/likes/'+like.icon">
+        <a class="what" [href]="like.link" target="_blank">{{like.what}}</a>
+    </div>
+    <p class="content"> {{like.whys}} </p>
+    <mat-card-footer class="chips">
+        <span class="chip" *ngFor="let tag of like.tags">
+            {{ '#'+tag | lowercase }}
+        </span>
+    </mat-card-footer>
+</mat-card>

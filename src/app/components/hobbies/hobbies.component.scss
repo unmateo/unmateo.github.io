@@ -1,0 +1,102 @@
+:host {
+    margin:auto;
+}
+
+.cell-size {
+    width: 160px;
+    height: 160px;
+}
+
+input {
+    display: none;
+}
+
+label {
+    @extend .cell-size;
+    perspective: 1000px;
+    transform-style: preserve-3d;
+    display: block;
+    cursor: pointer;
+    font-size: 3rem;
+    color: slategray;
+}
+
+.card {
+    position: relative;
+    height: 100%;
+    width: 100%;
+    -webkit-transform-style: preserve-3d;
+    transform-style: preserve-3d;
+    -webkit-transition: all 600ms;
+    transition: all 600ms;
+    z-index: 20;
+    border:solid slategray 1px;
+    border-radius: 50%;
+    margin:auto;
+    div {
+        position: absolute;
+        height: 100%;
+        width: 100%;
+        backface-visibility: hidden;
+        display: flex;
+    }
+    .back {
+        transform: rotateX(180deg);
+    }
+    .front p {
+        margin: auto;
+    }
+}
+
+label:hover .card {
+    transform: rotateX(20deg);
+    box-shadow: 0 5px 5px slategray;
+}
+
+:checked + .card {
+    transform: rotateX(180deg);
+}
+
+label:hover :checked + .card {
+    transform: rotateX(160deg);
+    box-shadow: 0 5px 5px slategray;
+}
+
+.container {
+    display: grid;
+    justify-items: center;
+    align-items: center;
+    grid-template-columns: repeat(3,1fr);
+    grid-gap: 2rem;
+}
+
+.hobbie {
+    width: 40%;
+    margin: auto;
+}
+
+@media only screen and (max-width: 800px) {
+    .cell-size {
+        width: 120px;
+        height: 120px;
+    }
+}
+
+@media only screen and (max-width: 600px) {
+    .cell-size {
+        width: 100px;
+        height: 100px;
+    }
+    .container {
+        grid-gap: 1rem;
+    }
+}
+@media only screen and (max-width: 400px) {
+    .cell-size {
+        width: 64px;
+        height: 64px;
+    }
+    .container {
+        grid-gap: 8px;
+    }
+}

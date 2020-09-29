@@ -3,7 +3,7 @@ import { Component, Input, Output, HostListener, EventEmitter } from '@angular/c
 @Component({
   selector: 'app-me-card',
   templateUrl: './me-card.component.html',
-  styleUrls: ['../me.component.scss']
+  styleUrls: ['../hobbies.component.scss']
 })
 
 export class MeCardComponent {
