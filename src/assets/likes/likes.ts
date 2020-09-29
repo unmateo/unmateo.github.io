@@ -26,6 +26,12 @@ export const likes: Like[] = [
         tags: ["PYTHON", "SOFTWARE", "TESTING"],
         icon: 'pytest.png'
     }, {
+        what: "SQLAlchemy",
+        whys: "The most complete python SQL toolkit and ORM.",
+        link: "https://www.sqlalchemy.org/",
+        tags: ["PYTHON", "SOFTWARE"],
+        icon: 'sqlalchemy.png'
+    }, {
         what: "Docker",
         whys: "Allows you to easily control and replicate your app's environment.",
         link: "https://www.docker.com/",
@@ -37,5 +43,11 @@ export const likes: Like[] = [
         link: "https://dev.to/",
         tags: ["BLOG", "WEBSITE"],
         icon: 'dev.png'
+    }, {
+        what: "Angular",
+        whys: "Great frontend framework.",
+        link: "https://angular.io/",
+        tags: ["FRONTEND", "WEB", "SOFTWARE"],
+        icon: 'angular.png'
     }
 ]
