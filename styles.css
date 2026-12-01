@@ -1,0 +1,43 @@
+html,
+body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+  background: #111;
+}
+
+#stage {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+}
+
+#dvd {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  display: block;
+  width: min(40vw, 218.888889vh);
+  height: auto;
+  color: #E30613;
+  transform: translate(-50%, -50%);
+}
+
+#dvd.is-black g {
+  stroke: #fff;
+  stroke-width: 4;
+  paint-order: stroke fill;
+}
+
+@media (min-width: 768px) {
+  #dvd {
+    width: min(calc(100vw / 3.8), 218.888889vh);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  #dvd {
+    will-change: transform;
+  }
+}
